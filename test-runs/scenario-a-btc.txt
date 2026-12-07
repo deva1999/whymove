@@ -1,0 +1,10 @@
+[mode: fixture | symbol: BTC | credits today: 0]
+Klasifikasi: volume-backed / market-wide / continuation  
+
+Observasi: BTC naik +6.8% dalam 24 jam (percent_change_24h = 6.8) dan +1.4% dalam 1 jam (percent_change_1h = 1.4), sementara volume 24 jam naik +38.5% (volume_change_24h_pct = 38.5). Total pasar juga naik +6.1% (total_market_cap_change_24h_pct = 6.1) dan dominasi BTC sedikit naik dari 57.0% ke 57.2%. BTC muncul di CMC trending dan indeks Fear & Greed berada di 78 (Extreme Greed), naik dari 64 kemarin. Token‑vs‑market delta = 0.7 poin, menunjukkan BTC sedikit mengungguli pasar.  
+
+Interpretasi: Volume yang kuat biasanya menandakan tekanan beli yang mendukung kenaikan harga, dan perhatian pasar (trending, greed tinggi) biasanya berhubungan dengan sentimen bullish. Karena pasar secara keseluruhan juga naik, pola ini lebih cenderung mencerminkan rally pasar luas daripada faktor khusus BTC.  
+
+Keterbatasan: Data tidak mengungkapkan penyebab eksternal seperti berita atau kebijakan makro; hanya menunjukkan korelasi antara volume, perhatian, dan pergerakan harga.  
+
+Ini analisis data, bukan saran keuangan.

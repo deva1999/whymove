@@ -1,0 +1,16 @@
+[mode: fixture | symbol: ORBT | credits today: 16]
+Classification: thin / token-specific / drift  
+
+**Observations**  
+- ORBT price fell **‑2.1% (1h)**, **‑17.4% (24h)** and **‑21.9% (7d)**【percent_change_1h:-2.1】【percent_change_24h:-17.4】【percent_change_7d:-21.9】.  
+- 24‑h volume is **$3.9 M**, down **‑38.2%** from the previous day【volume_24h_usd:3900000】【volume_change_24h_pct:-38.2】.  
+- The total crypto market rose **+0.8%** in the same 24 h【total_market_cap_change_24h_pct:0.8】.  
+- ORBT is not in CMC trending and the Fear‑and‑Greed index is neutral【in_cmc_trending:no】【fear_and_greed_value:55】.  
+
+**Inference**  
+The token’s decline is far steeper than the market’s modest rise, indicating a **token‑specific weakness**. Shrinking volume points to a **thin drift** rather than a volume‑driven spike, and the same‑direction move on 1h and 24h suggests a continuation of the downtrend.  
+
+**What the data cannot tell**  
+Because there is **no corroborating signal** (no volume surge, no trending, market not down), the data does **not show a clear cause** for the drop. External news, on‑chain activity, or fundamental changes are unknown.  
+
+This is data analysis, not financial advice.

@@ -1,0 +1,7 @@
+# secrets & runtime state — never commit
+secrets.env
+credit_ledger.json
+__pycache__/
+*.pyc
+*.log
+bot.pid

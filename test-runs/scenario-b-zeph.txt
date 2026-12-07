@@ -1,0 +1,8 @@
+[mode: fixture | symbol: ZEPH | credits today: 4]
+Klasifikasi: thin / token-specific / spike  
+
+Observasi: Zephyr (ZEPH) naik **+41.6% dalam 1 jam** dan **+212.4% dalam 24 jam** (juga +186 % 7 hari, +240.5 % 30 hari). Volume 24 jam hanya **$196.4 k** dengan **+9.8 %** perubahan volume, sementara total pasar hanya naik **+1.1 %** kapitalisasi 24 jam. Token tidak masuk daftar trending CMC, dan dominasi BTC tetap stabil (57.4 %).  
+
+Interpretasi: Kenaikan harga ZEPH jauh melampaui pergerakan pasar (delta **211.3 poin**) namun volume yang hanya naik **9.8 %** tidak menguatkan lonjakan tersebut, yang biasanya menandakan likuiditas tipis dan kemungkinan pergerakan spekulatif. Karena tidak ada sinyal volume, tren, atau faktor pasar yang mendukung, data **tidak menunjukkan penyebab yang jelas**.  
+
+Ini analisis data, bukan saran keuangan.
