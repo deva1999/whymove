@@ -1,0 +1,10 @@
+[mode: live | symbol: BTC | credits today: 3]
+Klasifikasi: thin / mixed / reversal-early  
+
+**Observasi:** BTC naik **+2.0 %** dalam 24 jam (price_usd 47 585 USD) sementara total market cap hanya **+1.09 %** (token_vs_market_delta = 0.91 poin)【"percent_change_24h": 2.0】【"total_market_cap_change_24h_pct": 1.09】【"token_vs_market_delta_24h_points": 0.91】. Volume 24 jam sebesar **$45.96 B** dengan kenaikan **+12.08 %**, namun volume tidak menguatkan kenaikan harga (volume_read menyatakan “volume does NOT confirm the rise”)【"volume_24h_usd": 45960076722.43226】【"volume_change_24h_pct": 12.08】. Pergerakan 1 jam **-0.02 %** berlawanan dengan tren 24 jam, menandakan potensi pembalikan awal (horizon_alignment)【"percent_change_1h": -0.02】【"horizon_alignment": "1h move opposes the 24h move (possible early reversal)】. Dominasi BTC naik dari 54.88 % ke 55.42 % dan indeks Fear & Greed berada di **3 (Extreme fear)**, menunjukkan sentimen pasar sangat takut【"btc_dominance_pct": 55.420327282307】【"btc_dominance_yesterday_pct": 54.87538682】【"fear_and_greed_value": 3】.  
+
+**Inferensi:** Kenaikan BTC tampak mengikuti kenaikan pasar secara keseluruhan (market‑wide) namun dengan amplifikasi kecil, sehingga pola “mixed”. Karena volume tidak kuat, kenaikan harga kemungkinan didorong oleh sentimen pasar (fear‑to‑greed) bukan oleh tekanan beli yang besar. Penurunan 1 jam mengisyaratkan kemungkinan pembalikan awal.  
+
+**Keterbatasan:** Data tidak mengungkap penyebab spesifik (mis. berita, kebijakan) dan tidak dapat memprediksi kelanjutan volume atau arah harga selanjutnya.  
+
+Ini analisis data, bukan saran keuangan.
